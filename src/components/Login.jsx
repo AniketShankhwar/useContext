@@ -15,9 +15,9 @@ function Login() {
   return (
     <div>
         <h2>Login</h2>
-        <input value={username} onClick={(e) => setUsername(e.target.value)} type='text' placeholder='username'/>
+        <input value={username} onChange={(e) => setUsername(e.target.value)} type='text' placeholder='username'/>
         {" "}
-        <input value={password} onClick={(e) => setPassword(e.target.value)} type='text' placeholder='password'/>
+        <input value={password} onChange={(e) => setPassword(e.target.value)} type='text' placeholder='password'/>
         <button onClick={handleSubmit}>Submit</button>
     </div>
   )
